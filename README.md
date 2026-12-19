@@ -6,6 +6,7 @@
 > - **Original Author:** [露西娅 (@luxiya0102)](https://x.com/luxiya0102)
 > - **Original Title:** *为什么 AI 做出来的游戏，总有一股廉价感？*
 > - **Published:** December 19, 2026
+> - **Published Translation:** https://aigamedesign.michaelzfreeman.org/
 
 All credit for the original article and illustrations belongs to the original author.
 
