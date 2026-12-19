@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Do Games Made by AI Always Feel Cheap? (English Translation)</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --ink: #1b1f24;
+    --muted: #57606a;
+    --accent: #c77d0a;
+    --border: #e5e8ec;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 16px 64px;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.72;
+    font-size: 16.5px;
+  }
+  article {
+    max-width: 860px;
+    margin: 0 auto;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 40px 44px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+  }
+  header {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 18px;
+    margin-bottom: 24px;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 6px;
+  }
+  h1 {
+    font-size: 32px;
+    line-height: 1.2;
+    margin: 0;
+    letter-spacing: -0.02em;
+  }
+  h2 {
+    font-size: 23px;
+    margin: 40px 0 14px;
+    padding-top: 8px;
+    border-top: 1px solid var(--border);
+    letter-spacing: -0.01em;
+  }
+  h3 {
+    font-size: 17px;
+    margin: 22px 0 8px;
+  }
+  figure {
+    margin: 22px 0;
+    padding: 0;
+  }
+  figure img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  }
+  figcaption {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 8px;
+    text-align: center;
+  }
+  blockquote {
+    margin: 18px 0;
+    padding: 14px 20px;
+    background: #fff9ec;
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    color: #3a2d12;
+  }
+  ul, ol { padding-left: 24px; }
+  li { margin: 5px 0; }
+  code {
+    background: #f0f2f5;
+    padding: 2px 6px;
+    border-radius: 5px;
+    font-size: 0.92em;
+  }
+  .bio {
+    margin-top: 36px;
+    padding: 18px 22px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    font-size: 14.5px;
+    color: var(--muted);
+  }
+  @media (max-width: 640px) {
+    article { padding: 24px 20px; }
+    h1 { font-size: 25px; }
+  }
+</style>
+</head>
+<body>
+<article>
+  <header>
+    <h1>Why Do Games Made by AI Always Feel Cheap?</h1>
+    <div class="meta"><a href="https://x.com/luxiya0102/status/2134149834861093084">Original X article by <strong>Lucia (露西娅, @luxiya0102)</strong></a>· Dec 19, 2026 · Translated with English image annotations</div>
+  </header>
+
+  <figure>
+    <img src="translated_images/01_cover_why_ai_games_feel_cheap.png" alt="Cover banner: Why Do AI-Made Games Always Feel Cheap?">
+    <figcaption>Image 1 — Cover Banner</figcaption>
+  </figure>
+
+  <p>Making a game with AI is no longer hard. Give Codex or Claude Code a gameplay description, and you can quickly get a playable game. Then ask AI to create characters, scenes, UI, animations — even add a shop, leaderboards, and hundreds of levels. Functionally, the game looks finished.</p>
+  <p>But once you actually open it and play for a few minutes, a problem shows up: the characters aren't refined enough, the scenes lack depth, the buttons look like web templates, controls have no feedback, and the animations feel mechanical. Every feature works, yet put together it still doesn't feel like a mature, finished game.</p>
+  <p>Why? Because we often get one thing wrong: <strong>AI can generate game assets, but generating assets is not the same as designing a game.</strong></p>
+  <p>A game's sense of quality has never come from a single gorgeous image; it comes from a complete experience built from art, interaction, motion, sound effects, and detail. Today, let's talk about how to help AI-developed games truly shake off that "demo feel."</p>
+
+  <h2>01. Why Do AI-Made Games Easily Feel Cheap?</h2>
+  <p>I think there are four main reasons.</p>
+
+  <figure>
+    <img src="translated_images/02_comparison_cheap_vs_premium.png" alt="Comparison: Typical AI Game vs Mature Game">
+    <figcaption>Image 2 — Typical AI Game (Cheap Feel) vs. Mature Game (Premium Feel)</figcaption>
+  </figure>
+
+  <p><strong>First, inconsistent art style.</strong> Characters are in one art style, scenes in another, and UI in a third. Each asset looks fine alone, but placed together they feel disjointed.</p>
+  <p><strong>Second, lack of interaction feedback.</strong> When the player clicks a button, the game just executes the action with no obvious response, animation, or sound. The player knows the click registered, but feels no joy from the interaction.</p>
+  <p><strong>Third, animations lack rhythm.</strong> Moments that should have punch don't, and moments that should feel light feel clunky instead. Animation only makes objects move rather than helping the player feel the force behind the action.</p>
+  <p><strong>Fourth, unpolished details.</strong> Details like typography, spacing, shadows, materials, lighting, and sound effects have no unified standard. Each issue might seem minor alone, but together they create an unmistakable sense of cheapness.</p>
+  <p>A game's true quality is rarely determined by its best asset — it is dragged down by its weakest part of the experience.</p>
+
+  <h2>02. Don't Generate Assets First — Establish Art Guidelines First</h2>
+
+  <figure>
+    <img src="translated_images/03_art_bible_infographic.png" alt="Don't generate assets first — establish art guidelines first">
+    <figcaption>Image 3 — Building an Art Bible Before Generating Assets</figcaption>
+  </figure>
+
+  <p>This is the habit I think is most worth changing in AI game development. When asking AI to generate assets, many people like to use prompts like this:</p>
+  <blockquote>"Help me design a set of gorgeous 3D cartoon game assets, commercial-grade quality, high-end visual effect."</blockquote>
+  <p>The problem is: what does "high-end" mean? Every time AI generates something, it may interpret that differently. The first time, the character is rounded toy-style; the second time, the scene leans realistic 3D; the third time, the UI turns flat. In the end, you get more and more assets, and the overall style gets messier and messier.</p>
+  <p>The solution is to establish an <strong>Art Bible</strong> (game art guidelines) first. Take a 3D toy-style parking puzzle game as an example:</p>
+
+  <figure>
+    <img src="translated_images/04_art_bible_table.png" alt="Art Bible example specification table">
+    <figcaption>Image 4 — Art Bible Example Specification Table</figcaption>
+  </figure>
+
+  <p>These guidelines should serve as visual constraints for the entire project. Going forward, every character, scene, button, and icon must reference this same set of rules. You can also have AI generate a style reference board first — confirming character three-view turnarounds, color palette, materials, lighting, and UI style — before starting batch production. Don't let AI re-decide what the game looks like every time; have it work within an established design system.</p>
+
+  <h2>03. A Premium Feel Isn't About Piling On Effects — It's About Restraint</h2>
+  <p>AI has an easy trap to fall into: over-designing. Ask it to polish a button, and it may add gradients, outlines, drop shadows, and specular highlights. Ask it to polish a home screen, and it may pile on decorations, particles, and animations. Every individual piece gets more complex, while the overall screen actually looks worse.</p>
+  <p>Good game UI should have a clear information hierarchy. When a player opens the game:</p>
+  <ul>
+    <li><strong>First glance:</strong> see the core gameplay.</li>
+    <li><strong>Second glance:</strong> understand the current goal.</li>
+    <li><strong>Third glance:</strong> see secondary/supporting features.</li>
+  </ul>
+  <p>Not every element needs to compete for attention. In a match/elimination game, for example, the board should be the visual focus, the background should intentionally step back, and reward info should be clear without interfering with core controls. Truly high-end design isn't making every single element look flashy — it's putting every element in the right place.</p>
+
+  <h2>04. "Game Feel" Isn't Dark Magic — It Can Be Engineered</h2>
+  <p>This is where many AI games fall short. Suppose the player taps a car:</p>
+  <ul>
+    <li><strong>Ordinary implementation:</strong> Tap → Car moves → Disappears. Functionally correct, but lacking experience.</li>
+    <li><strong>Better implementation:</strong> Tap response → Slight scale bounce → Engine starts → Smooth movement → Reaches target → Visual feedback → Plays sound effect.</li>
+  </ul>
+  <p>Every single step affects how the game feels to the player. For example, a single match/clear action can be broken down into:</p>
+
+  <figure>
+    <img src="translated_images/05_match_action_breakdown_table.png" alt="Match action breakdown table">
+    <figcaption>Image 5 — Match / Clear Action Breakdown</figcaption>
+  </figure>
+
+  <p>One thing worth noting here: <strong>more animation isn't always better.</strong> If every tap plays a long animation, it actually hurts responsiveness and efficiency. Good motion serves the game's pacing: simple actions should feel crisp and light, important actions should carry weight/impact, and special rewards should feel ceremonial.</p>
+  <p>Tools like Godot's <code>Tween</code> and <code>AnimationPlayer</code> help developers build reusable animation and feedback systems. I recommend encapsulating common tap, clear, combo, failure, and level-complete feedback into standalone components so you don't have to rebuild them for your next game.</p>
+
+  <h2>05. Use AI to Build a Reusable Quality Standard</h2>
+
+  <figure>
+    <img src="translated_images/06_quality_standards_infographic.png" alt="Use AI to build reusable quality standards">
+    <figcaption>Image 6 — Quality Checklist, Scoring System, and Reusable Loop</figcaption>
+  </figure>
+
+  <p>If you judge whether a game is good purely by gut feel each time, quality is hard to keep consistent. A better approach is turning aesthetic expectations into executable inspection criteria. For example, create a <strong>game quality acceptance checklist</strong>:</p>
+  <h3>Art Check</h3>
+  <ul>
+    <li>Are characters, scenes, and UI unified?</li>
+    <li>Is the color palette harmonious?</li>
+    <li>Are materials and lighting consistent?</li>
+    <li>Is there obvious visual mismatch between assets?</li>
+  </ul>
+  <h3>Interaction Check</h3>
+  <ul>
+    <li>Do taps respond promptly?</li>
+    <li>Do actions give clear feedback?</li>
+    <li>Are there accidental mis-taps?</li>
+    <li>Do animations block or slow down input?</li>
+  </ul>
+  <h3>Motion / Animation Check</h3>
+  <ul>
+    <li>Do animations have rhythm?</li>
+    <li>Do important actions have enough impact?</li>
+    <li>Are there too many particle effects?</li>
+    <li>Are there unnecessary waits?</li>
+  </ul>
+  <h3>Overall Experience Check</h3>
+  <ul>
+    <li>Is the home screen appealing enough?</li>
+    <li>Is level 1 easy to understand?</li>
+    <li>Does clearing a level feel rewarding?</li>
+    <li>Does the player want to keep playing?</li>
+  </ul>
+
+  <p>You can go a step further and create a <strong>scoring system</strong>:</p>
+
+  <figure>
+    <img src="translated_images/07_scoring_weights_table.png" alt="Suggested scoring weights table">
+    <figcaption>Image 7 — Suggested Quality Scoring Weights</figcaption>
+  </figure>
+
+  <p>These weights are only early-stage reference values, not an industry standard — adjust them for different genres. Also, scores cannot replace real playtesting. A script can check whether UI overflows, whether assets failed to load, or whether frame rate hits target, but it can barely tell from screenshots alone whether a game is actually <em>fun</em>.</p>
+
+  <h2>06. Use Agents to Build a Game Quality Optimization Workflow</h2>
+
+  <figure>
+    <img src="translated_images/08_multi_agent_workflow_infographic.png" alt="Use Agents to build a game quality workflow">
+    <figcaption>Image 8 — Multi-Agent Optimization Pipeline &amp; Architecture</figcaption>
+  </figure>
+
+  <p>This is where AI game development is genuinely worth going deep. Don't ask a single coding agent to do everything from start to finish every time. Break quality optimization into several collaborating roles:</p>
+  <ul>
+    <li><strong>Visual Design Agent:</strong> Analyzes the existing game's visual issues; checks characters, scenes, UI, and overall art guidelines.</li>
+    <li><strong>Interaction / UX Agent:</strong> Reviews control flows, feedback mechanisms, animation rhythm, and usability issues.</li>
+    <li><strong>Asset Production Agent:</strong> Generates or organizes game assets strictly following the established art guidelines.</li>
+    <li><strong>Quality Assurance (QA) Agent:</strong> Runs the game, captures screenshots, checks UI layout, detects anomalies, and outputs an issue list.</li>
+    <li><strong>Orchestrator Agent:</strong> Coordinates tasks, consolidates results, and schedules the next optimization round.</li>
+  </ul>
+  <p>One critical point: <strong>an agent should not give itself a high score.</strong> Verification works best when combining automated tests, fixed-frame screenshots, rule-based checks, and human playtesting.</p>
+  <p>The full process forms a closed loop: <strong>Find issues → Analyze root causes → Draft fix plan → Execute changes → Automated QA → Human playtest → Update design guidelines.</strong> Each optimization pass shouldn't just fix a single screen — it should also accumulate reusable design assets.</p>
+
+  <h2>07. A Quality Optimization Prompt You Can Hand Straight to Codex</h2>
+  <p>If you already have a working mini-game, you can use the prompt below directly.</p>
+
+  <figure>
+    <img src="translated_images/09_codex_prompt_card.png" alt="Codex quality optimization prompt card">
+    <figcaption>Image 9 — Annotated Quality Optimization Prompt</figcaption>
+  </figure>
+
+  <h2>Closing Thoughts</h2>
+  <p>AI is making game assets, code, and content cheaper and cheaper. But game quality doesn't automatically improve just because generation gets faster. In the past, a developer might spend a long time crafting a single set of assets. Now AI can generate dozens of sets in minutes. Without a unified design language, however, those dozens of sets only make the game more chaotic.</p>
+  <p>In the future, the most competitive AI game developers won't necessarily be the people best at writing prompts. They will be the people who know how to set design standards, understand player experience, and relentlessly polish their product. AI can help you spin up a game fast — but what actually makes players stay is your judgment on quality and your insistence on detail.</p>
+  <p>Making a game that <em>runs</em> is just the beginning. Making a game players want to open again and again — that's the real skill.</p>
+
+  <div class="bio">
+    <strong>Author Bio — Lucia (露西娅, @luxiya0102)</strong><br>
+    💻 Big-tech worker by day, indie/wild game developer by night<br>
+    🎮 One person, one computer, a few AIs — trying to make something fun<br>
+    💰 Day job earns money; side project burns it<br>
+    ✨ Sharing AI tech, game dev, and daily lessons learned the hard way
+  </div>
+</article>
+</body>
+</html>
